@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-06 15:23"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-06 15:23"
+modified: "2026-12-09 18:15"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -136,26 +136,60 @@ fm_reserved2: ""
 # 📦 Project Outcomes
 
 ## 🔖 Stav projektu
-- Stručný update (čo funguje, čo nie)
+
+Stav k 9. 12. 2026:
+
+- **Hotové:** CAD model šúpača v dvoch variantoch uchytenia ramena, vyrobené hliníkové diely (frézovanie na CNC, obrobenie hrany, zalisovanie čapu) a ich skúšobné zloženie na základnej doske.
+- **Rozpracované:** kompletná montáž mechanizmu s kľukou, hriadeľom a čepeľou.
+- **Zatiaľ neoverené:** šúpanie ovocia a zeleniny, pevnosť zostavy a pohodlie ovládania.
+
+:::info Doplniť
+Po montáži a prvých skúškach aktualizuj tento odsek: čo funguje, čo nie a čo ste museli upraviť.
+:::
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
-1. Business požiadavky
-2. Top Level Architecture
-3. Solution Architecture
-4. Analysis
-5. Design
-6. Implementation
-7. Verification & Testing
-8. Operation
+
+| Fáza | Výstup | Stav |
+|---|---|---|
+| 1. Business požiadavky | Cieľ, zákazník a kritérium úspechu v [Business](../../projects/PRJ026/sdlc/01-business/notes.md) | ✅ hotové |
+| 2. Top Level Architecture | [Diagram komponentov](../../projects/PRJ026/sdlc/03-solution-architecture/design.md) – základná doska, podpery, hriadeľ, kľuka, rameno s čepeľou | ✅ hotové |
+| 3. Solution Architecture | Dva varianty uchytenia ramena – s pružinou a na priečnom čape ([Solution Architecture](../../projects/PRJ026/sdlc/03-solution-architecture/design.md)) | ✅ hotové (CAD) |
+| 4. Analysis | Požiadavky a backlog v [Analysis](../../projects/PRJ026/sdlc/04-analysis/backlog.md) | 🟡 rozpracované |
+| 5. Design | [Návrh pre výrobu a prototyp](../../projects/PRJ026/sdlc/05-design/prototype.md) | ✅ hotové |
+| 6. Implementation | [Výroba dielov 9. 12. 2026](../../projects/PRJ026/sdlc/06-implementation/code-links.md) | 🟡 diely vyrobené, montáž prebieha |
+| 7. Verification & Testing | [Skúšky šúpania, pevnosti a ovládania](../../projects/PRJ026/sdlc/07-testing-verification/test-report.md) | ⬜ čaká |
+| 8. Operation | [Návod na použitie a údržbu](../../projects/PRJ026/sdlc/08-operation/operations.md), ukážka na prezentácii | ⬜ čaká |
 
 ## 🏆 Finálny produkt
-- Čo tím reálne dodal
-- Ako to vyzerá (screenshoty, demo, repo link)
+
+Hotový výrobok zatiaľ zmontovaný nie je. Dokumentácia projektu je v priečinku projektu **PRJ026**:
+
+- 🎬 [Prezentácia projektu (slides)](../../projects/PRJ026/presentation/slides.md)
+- 🏭 [Výroba dielov – fotky a videá](../../projects/PRJ026/sdlc/06-implementation/code-links.md)
+- 🧪 [Prvý prototyp – skúšobné zloženie](../../projects/PRJ026/sdlc/05-design/prototype.md)
+- 📊 [Test report](../../projects/PRJ026/sdlc/07-testing-verification/test-report.md)
+
+:::info Doplniť
+Fotka a video hotového šúpača pri práci a odkaz na repozitár.
+:::
 
 ## 🧭 Porovnanie s Project Summary
-- Čo sme plánovali vs. čo sme naozaj dodali
+
+| Plánovali sme | Aktuálny stav |
+|---|---|
+| Návrh mechanizmu a 3D model | ✅ Model hotový, porovnávame dva varianty uchytenia ramena |
+| Konštrukcia prevažne z hliníka | ✅ Diely vyrobené z hliníkového plechu |
+| CNC frézovanie a ďalšie spracovanie kovov | ✅ Frézovanie na portálovej aj stolovej fréze, lisovanie čapu |
+| Obstaranie čepele a spojovacích prvkov, zostavenie | 🟡 Skúšobné zloženie hotové, kompletná montáž prebieha |
+| Overenie opakovaného šúpania ovocia a zeleniny | ⬜ Zatiaľ neprebehlo |
+| Funkčný a otestovaný šúpač do januára | ⬜ Podľa plánu |
+
+:::info Doplniť
+Po dokončení doplň, čo ste dodali inak, než ste plánovali, a prečo.
+:::
 
 ---
 
 ## Navigácia
+- [🎬 Prezentácia projektu](../../projects/PRJ026/presentation/slides.md)
 - [↩️ Späť](../index.md)

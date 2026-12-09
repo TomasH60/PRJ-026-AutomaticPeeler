@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-06 15:23"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-06 15:23"
+modified: "2026-12-09 18:15"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -135,28 +135,23 @@ fm_reserved2: ""
 
 # 🎬 Final Presentation
 
-## 🔖 Stav projektu
-- Stručný update (čo funguje, čo nie)
+Finálna prezentácia projektu je v priečinku projektu **PRJ026**, v rovnakej štruktúre ako na triednom dashboarde:
+
+➡️ **[PRJ026 — Presentation (slides)](../../projects/PRJ026/presentation/slides.md)**
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
-1. Business požiadavky
-2. Top Level Architecture
-3. Solution Architecture
-4. Analysis
-5. Design
-6. Implementation
-7. Verification & Testing
-8. Operation
-
-## 🏆 Finálny produkt
-- Čo tím reálne dodal
-- Ako to vyzerá (screenshoty, demo, repo link)
-
-## 🧭 Porovnanie s Project Summary
-- Čo sme plánovali vs. čo sme naozaj dodali
+1. [Business](../../projects/PRJ026/sdlc/01-business/notes.md)
+2. Top Level Architecture – `projects/PRJ026/sdlc/02-top-level-architecture/diagram.drawio`
+3. [Solution Architecture](../../projects/PRJ026/sdlc/03-solution-architecture/design.md)
+4. [Analysis](../../projects/PRJ026/sdlc/04-analysis/backlog.md)
+5. [Design](../../projects/PRJ026/sdlc/05-design/prototype.md)
+6. [Implementation](../../projects/PRJ026/sdlc/06-implementation/code-links.md)
+7. [Verification & Testing](../../projects/PRJ026/sdlc/07-testing-verification/test-report.md)
+8. [Operation](../../projects/PRJ026/sdlc/08-operation/operations.md)
 
 ## ⏱️ Časovanie
 - 10–12 minút prezentácia + Q&A
 
 ## Navigácia
+- [📦 Project Outcomes](../project-outcomes/index.md)
 - [↩️ Späť](../index.md)

@@ -72,7 +72,7 @@ locale: "sk"
 created: "2026-10-06 15:23"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-06 15:23"
+modified: "2026-12-09 17:30"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -132,9 +132,29 @@ fm_reserved1: ""
 fm_reserved2: ""
 ---
 
-# 👥 Študenti – Dashboard
+# AutomaticPeeler – ručný šúpač jabĺk
 
-V tejto sekcii sa nachádzajú študentské deliverables.
+Kľukou otáčame hriadeľ, na ktorého hroty sa nasadí jablko. Dve podpery vedú hriadeľ nad základňou. Na CAD modeloch porovnávame dve možnosti uchytenia šúpacieho ramena.
+
+## Rameno s pružinou
+
+![Zostava s kľukou a pružinou medzi ramenom a základňou](./rameno-pruzina.png)
+
+Rameno sa otáča okolo zvislého čapu. Pružina medzi ramenom a základňou má pritláčať čepeľ k jablku, aby pri otáčaní sledovala jeho obrys.
+
+## Rameno na priečnom čape
+
+![Šikmé rameno so zelenou čepeľou pred hrotmi hriadeľa](./rameno-cap.png)
+
+V tomto variante je rameno uložené medzi dvoma stojkami na priečnom čape. Zelené zvýraznenie ukazuje polohu čepele voči hrotom držiaka ovocia.
+
+## 📌 Stav projektu
+
+Diely šúpača sú vyrobené z hliníka a skúšobne zložené (9. 12. 2026). Teraz dokončujeme montáž a pripravujeme skúšky šúpania.
+
+- 🛠️ [PRJ026 — projekt v štruktúre triedneho dashboardu (prezentácia + SDLC)](./projects/PRJ026/index.md)
+- 🎬 [Prezentácia projektu (slides)](./projects/PRJ026/presentation/slides.md)
+- 🏁 [Project Outcomes – stav projektu](./students/project-outcomes/index.md)
 
 ## 🔗 Navigácia
 

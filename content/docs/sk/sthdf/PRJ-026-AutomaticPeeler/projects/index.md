@@ -139,6 +139,7 @@ V tejto sekcii nájdeš všetky projektové výstupy pre STHDF.
 
 ## 🔗 Navigácia
 
+- [🛠️ PRJ026 — AutomaticPeeler (štruktúra triedneho dashboardu)](./PRJ026/index.md)
 - [7Ds – Manažérsky cyklus](./7ds/index.md)
 - [Q12 – Hodnotová os](./q12/index.md)
 - [SDLC – Technická dokumentácia](./sdlc/index.md)
