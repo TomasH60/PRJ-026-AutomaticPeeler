@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-09 18:45"
+modified: "2026-12-14 11:10"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -163,6 +163,39 @@ Vyrobené diely sme poskladali na základnú dosku, aby sme overili, či do seba
   </figure>
 </div>
 
-:::info Doplniť
-Zistenia zo skúšobného zloženia (čo sedelo, čo treba upraviť) a fotka zmontovaného prototypu.
-:::
+## 🏆 Finálny produkt
+
+Po skúšobnom zložení sme pridali závitovú tyč Ø 8 mm s maticami, disk s hrotmi, kľuku a rameno s čepeľou na priečnom čape. Podstava má rozmery 25 × 13 cm.
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem', margin: '1rem 0 1.5rem'}}>
+  <figure style={{margin: 0}}>
+    <img src={require('../../media/vyroba/foto-22-produkt-celkovy-pohlad.jpg').default} alt="Hotový šúpač – celkový pohľad s kľukou, podperami a ramenom s čepeľou" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Celkový pohľad.</em></figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src={require('../../media/vyroba/foto-21-produkt-strana-cepele.jpg').default} alt="Šúpač zo strany ramena s čepeľou" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Strana ramena s čepeľou.</em></figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src={require('../../media/vyroba/foto-23-produkt-kluka.jpg').default} alt="Detail kľuky na konci závitovej tyče" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Kľuka na konci závitovej tyče.</em></figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src={require('../../media/vyroba/foto-24-produkt-rameno-s-cepelou.jpg').default} alt="Rameno s čepeľou a disk s hrotmi" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Rameno s čepeľou a disk s hrotmi.</em></figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src={require('../../media/vyroba/foto-25-produkt-pohlad-zhora.jpg').default} alt="Šúpač pri pohľade zhora" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Pohľad zhora.</em></figcaption>
+  </figure>
+</div>
+
+<video controls muted playsInline preload="metadata" style={{maxWidth: '420px', width: '100%', display: 'block', margin: '0 auto'}} poster={require('../../media/vyroba/video-08-otacanie-klukou-poster.jpg').default}>
+  <source src={require('../../media/vyroba/video-08-otacanie-klukou.mp4').default} type="video/mp4" />
+</video>
+
+*Video: otáčanie kľukou a detail ramena s čepeľou pri disku s hrotmi.*
+
+*Šúpač po montáži v dielni:*
+
+<img src={require('../../media/vyroba/foto-20-finalny-produkt.jpg').default} alt="Zmontovaný šúpač v dielni" style={{maxHeight: '420px', width: 'auto', maxWidth: '100%', display: 'block', margin: '0 auto 1rem', borderRadius: '8px'}} />

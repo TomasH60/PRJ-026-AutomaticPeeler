@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-09 18:45"
+modified: "2026-12-14 09:30"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -178,6 +178,6 @@ Praktickým testovaním overíme, že hotový výrobok dokáže opakovane ošúp
 
 - [x] Návrh mechanizmu a 3D model
 - [x] Výroba hliníkových dielov
-- [ ] Montáž a obstaranie čepele a spojovacích prvkov
+- [x] Montáž a obstaranie čepele a spojovacích prvkov
 - [ ] Testovanie a úpravy
 - [ ] Prezentácia s praktickou ukážkou

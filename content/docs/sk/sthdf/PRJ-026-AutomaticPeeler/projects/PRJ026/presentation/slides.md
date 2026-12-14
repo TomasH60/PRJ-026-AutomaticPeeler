@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-09 18:45"
+modified: "2026-12-14 11:10"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -137,7 +137,7 @@ fm_reserved2: ""
 # PRJ026 — Presentation
 
 
-<img src={require('../media/vyroba/foto-19-skusobne-zlozenie.jpg').default} alt="Skúšobne zložené hliníkové diely šúpača na základnej doske" style={{maxHeight: '480px', width: 'auto', maxWidth: '100%', display: 'block', margin: '0 auto 1rem', borderRadius: '8px'}} />
+<img src={require('../media/vyroba/foto-22-produkt-celkovy-pohlad.jpg').default} alt="Hotový šúpač AutomaticPeeler – hliníková podstava, podpery so závitovou tyčou, kľuka, disk s hrotmi a rameno s čepeľou" style={{maxHeight: '480px', width: 'auto', maxWidth: '100%', display: 'block', margin: '0 auto 1rem', borderRadius: '8px'}} />
 
 **AutomaticPeeler – ručný šúpač jabĺk**
 
@@ -149,21 +149,20 @@ fm_reserved2: ""
 Na trhu vnímame priestor pre kompaktný ručný šúpač s prémiovým spracovaním – taký, ktorý vydrží, dobre vyzerá a v kuchyni pôsobí ako estetický doplnok. Tento predpoklad overujeme porovnaním existujúcich produktov a spätnou väzbou používateľov.
 
 ### Riešenie
-Jablko sa nasadí na hroty hriadeľa. Otáčaním kľuky sa jablko točí a šúpacie rameno s čepeľou pri tom sleduje jeho obrys. Konštrukcia je prevažne z hliníka obrábaného na CNC fréze.
+Jablko sa nasadí na hroty disku upevneného na hriadeli. Otáčaním kľuky sa jablko točí a šúpacie rameno s čepeľou pri tom sleduje jeho obrys. Konštrukcia je prevažne z hliníka obrábaného na CNC fréze.
 
 ### Komponenty
 
 | Diel | Funkcia | Materiál / výroba |
 |---|---|---|
-| Základná doska | Nesie celú zostavu | Hliník, CNC frézovanie |
+| Základná doska | Nesie celú zostavu | Hliník, 25 × 13 cm, CNC frézovanie |
 | Dve podpery | Vedú hriadeľ nad základňou | Hliník, CNC frézovanie |
-| Hriadeľ s hrotmi | Drží a otáča jablko | doplniť |
-| Kľuka | Ručný pohon hriadeľa | doplniť |
-| Šúpacie rameno s čepeľou | Prikladá čepeľ k jablku | Rameno z hliníka, nakupovaná čepeľ |
+| Hriadeľ | Nesie držiak ovocia a prenáša otáčanie z kľuky | Závitová tyč Ø 8 mm, uchytená maticami v podperách |
+| Držiak ovocia | Hroty, na ktoré sa nasadí jablko | Hliníkový disk so zalisovanými hrotmi |
+| Kľuka | Ručný pohon hriadeľa | Hliníková páka s kolíkovou rúčkou, pripevnená maticou na konci závitovej tyče |
+| Šúpacie rameno s čepeľou | Prikladá čepeľ k jablku | Hliníkové rameno na priečnom čape, priskrutkovaná čepeľ |
 
-:::info Doplniť
-Doplň materiály hriadeľa a kľuky, typ čepele a rozmery hotového výrobku.
-:::
+**Rozmery podstavy:** 25 × 13 cm · **Hriadeľ:** Ø 8 mm
 
 ### Tím
 
@@ -195,9 +194,7 @@ V CAD modeli sme porovnávali dva spôsoby uchytenia šúpacieho ramena.
 | ![CAD zostava s ramenom otočným okolo zvislého čapu a pružinou](../media/cad/rameno-pruzina.png) | ![CAD zostava so šikmým ramenom medzi dvoma stojkami](../media/cad/rameno-cap.png) |
 | Rameno sa otáča okolo zvislého čapu, pružina pritláča čepeľ k jablku. | Rameno je uložené medzi dvoma stojkami na priečnom čape, zelená časť ukazuje polohu čepele. |
 
-:::info Doplniť
-Ktorý variant ste vybrali na výrobu a prečo (funkcia, vyrobiteľnosť, rozmery).
-:::
+Na výrobu sme zvolili variant **rameno na priečnom čape**. Rameno sa sklápa okolo čapu pri základnej doske a čepeľ je priskrutkovaná na jeho hornom konci.
 
 ## 🏭 Výroba {#vyroba}
 
@@ -228,6 +225,18 @@ Diely sme vyfrézovali z hliníkového plechu na portálovej CNC fréze s vákuo
   </figure>
 </div>
 
+<video controls muted playsInline preload="metadata" width="100%" poster={require('../media/vyroba/video-04-obrabanie-hrany-poster.jpg').default}>
+  <source src={require('../media/vyroba/video-04-obrabanie-hrany.mp4').default} type="video/mp4" />
+</video>
+
+*Video: obrábanie hrany dielu upnutého vo zveráku na stolovej fréze.*
+
+<video controls muted playsInline preload="metadata" width="100%" poster={require('../media/vyroba/video-05-lis-priprava-poster.jpg').default}>
+  <source src={require('../media/vyroba/video-05-lis-priprava.mp4').default} type="video/mp4" />
+</video>
+
+*Video: uloženie dielu a čapu pod piest lisu.*
+
 <video controls muted playsInline preload="metadata" width="100%" poster={require('../media/vyroba/video-06-lisovanie-capu-poster.jpg').default}>
   <source src={require('../media/vyroba/video-06-lisovanie-capu.mp4').default} type="video/mp4" />
 </video>
@@ -238,45 +247,57 @@ Diely sme vyfrézovali z hliníkového plechu na portálovej CNC fréze s vákuo
 
 Plán skúšok a výsledky sú v [Testing & Verification – test report](../sdlc/07-testing-verification/test-report.md).
 
-:::info Doplniť
-Krátke zhrnutie výsledkov skúšok a fotka alebo video zo šúpania.
-:::
-
 ## 📖 Návod na použitie {#navod}
 
 Podrobný návod, čistenie a bezpečnosť sú v [Operation – operations](../sdlc/08-operation/operations.md).
 
-1. Nasaď jablko na hroty hriadeľa.
-2. Prilož šúpacie rameno s čepeľou k jablku.
+1. Nasaď jablko na hroty disku na hriadeli.
+2. Sklop rameno s čepeľou k jablku.
 3. Otáčaj kľukou, kým čepeľ neprejde celý povrch jablka.
-4. Odkloň rameno a zlož ošúpané jablko.
+4. Odklop rameno a zlož ošúpané jablko.
 5. Po použití diely opláchni a utri; dávaj pozor na ostrú čepeľ.
 
-:::info Doplniť
-Uprav kroky podľa hotového výrobku (napr. ako sa rameno odkláňa, čo sa dá rozobrať pri čistení).
-:::
+## 🏆 Finálny produkt {#prototyp}
 
-## 🏆 Finálny prototyp {#prototyp}
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem', margin: '1rem 0 1.5rem'}}>
+  <figure style={{margin: 0}}>
+    <img src={require('../media/vyroba/foto-22-produkt-celkovy-pohlad.jpg').default} alt="Hotový šúpač – celkový pohľad s kľukou, podperami a ramenom s čepeľou" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Celkový pohľad.</em></figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src={require('../media/vyroba/foto-21-produkt-strana-cepele.jpg').default} alt="Šúpač zo strany ramena s čepeľou" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Strana ramena s čepeľou.</em></figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src={require('../media/vyroba/foto-23-produkt-kluka.jpg').default} alt="Detail kľuky na konci závitovej tyče" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Kľuka na konci závitovej tyče.</em></figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src={require('../media/vyroba/foto-24-produkt-rameno-s-cepelou.jpg').default} alt="Rameno s čepeľou a disk s hrotmi" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Rameno s čepeľou a disk s hrotmi.</em></figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src={require('../media/vyroba/foto-25-produkt-pohlad-zhora.jpg').default} alt="Šúpač pri pohľade zhora" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Pohľad zhora.</em></figcaption>
+  </figure>
+</div>
 
-<img src={require('../media/vyroba/foto-18-diely-pred-montazou.jpg').default} alt="Vyrobené hliníkové diely pred montážou" style={{maxHeight: '480px', width: 'auto', maxWidth: '100%', display: 'block', margin: '0 auto 1rem', borderRadius: '8px'}} />
+Hotový šúpač stojí na hliníkovej podstave 25 × 13 cm. V dvoch podperách je maticami uchytená závitová tyč Ø 8 mm, ktorá nesie disk s hrotmi na nasadenie jablka. Oproti nemu je na priečnom čape uložené rameno s priskrutkovanou čepeľou. Na druhom konci tyče je kľuka s kolíkovou rúčkou.
 
-Na skúšobnom zložení sme overili, že vyrobené diely do seba zapadajú.
+<video controls muted playsInline preload="metadata" style={{maxWidth: '420px', width: '100%', display: 'block', margin: '0 auto'}} poster={require('../media/vyroba/video-08-otacanie-klukou-poster.jpg').default}>
+  <source src={require('../media/vyroba/video-08-otacanie-klukou.mp4').default} type="video/mp4" />
+</video>
 
-:::info Doplniť
-Fotka a krátke video hotového, zmontovaného šúpača pri práci.
-:::
+*Video: otáčanie kľukou a detail ramena s čepeľou pri disku s hrotmi.*
+
 
 ## 🧭 Záver a ďalšia práca {#zaver}
 
 **Podrobnosti po fázach:** [Business](../sdlc/01-business/notes.md) · [Solution Architecture](../sdlc/03-solution-architecture/design.md) · [Analysis](../sdlc/04-analysis/backlog.md) · [Design](../sdlc/05-design/prototype.md) · [Implementation](../sdlc/06-implementation/code-links.md) · [Testing](../sdlc/07-testing-verification/test-report.md) · [Operation](../sdlc/08-operation/operations.md)
 
 **Ďalšie kroky:**
-- dokončiť montáž a otestovať šúpanie na rôznych druhoch ovocia a zeleniny,
+- otestovať šúpanie na rôznych druhoch ovocia a zeleniny,
 - získať spätnú väzbu od používateľov k ovládaniu a čisteniu,
 - podľa výsledkov upraviť mechanizmus, ergonómiu alebo povrchovú úpravu,
 - odhadnúť výrobné náklady pre prípadnú malú sériu.
-
-:::info Doplniť
-Čo sa nám podarilo, čo by sme nabudúce urobili inak a čo sme sa naučili.
-:::
 

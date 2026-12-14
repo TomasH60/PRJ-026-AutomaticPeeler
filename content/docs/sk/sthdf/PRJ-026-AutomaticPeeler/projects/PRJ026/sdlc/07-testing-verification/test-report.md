@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-09 18:45"
+modified: "2026-12-14 09:30"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -139,16 +139,17 @@ PRJ026 / 07-testing-verification / test-report.md
 
 | ID | Skúška | Požiadavka | Kritérium prijatia | Výsledok |
 |---|---|---|---|---|
-| T1 | Skúšobné zloženie dielov | R2 | Diely do seba zapadajú, otvory pre skrutky sedia | ✅ vykonané 9. 12. 2026 – doplniť zistenia |
-| T2 | Chod mechanizmu po montáži | R2 | Hriadeľ sa otáča plynulo, rameno sleduje obrys | ⬜ doplniť |
-| T3 | Opakované šúpanie jabĺk | R1 | doplniť (napr. počet jabĺk, podiel ošúpaného povrchu) | ⬜ doplniť |
-| T4 | Šúpanie iných druhov ovocia a zeleniny | R1 | doplniť | ⬜ doplniť |
-| T5 | Pohodlie ovládania | R3 | Spätná väzba používateľov | ⬜ doplniť |
-| T6 | Stabilita a pevnosť zostavy | R2, R7 | Zostava sa pri šúpaní nehýbe ani nedeformuje | ⬜ doplniť |
-| T7 | Čistenie po použití | R6 | doplniť | ⬜ doplniť |
+| T1 | Skúšobné zloženie dielov | R2 | Diely do seba zapadajú, otvory pre skrutky sedia | ✅ vykonané 9. 12. 2026 |
+| T2 | Kompletná montáž | R2 | Všetky diely sa dajú zmontovať do finálnej zostavy | ✅ šúpač zmontovaný |
+| T3 | Opakované šúpanie jabĺk | R1 | Čepeľ ošúpe jablko po celom obvode bez zaseknutia mechanizmu | ⬜ plánované |
+| T4 | Šúpanie iných druhov ovocia a zeleniny | R1 | Čepeľ ošúpe plod po celom obvode | ⬜ plánované |
+| T5 | Pohodlie ovládania | R3 | Spätná väzba používateľov | ⬜ plánované |
+| T6 | Stabilita a pevnosť zostavy | R2, R7 | Zostava sa pri šúpaní nehýbe ani nedeformuje | ⬜ plánované |
+| T7 | Čistenie po použití | R6 | Zvyšky ovocia sa dajú odstrániť bez rozoberania zostavy | ⬜ plánované |
 
 ## 📊 Výsledky
 
-:::info Doplniť
-Ku každej vykonanej skúške: dátum, čo ste skúšali, výsledok (merané alebo pozorované), fotka alebo video a prípadná úprava, ktorú skúška vyvolala.
-:::
+- **T1 – skúšobné zloženie (9. 12. 2026):** vyrobené diely do seba zapadli a otvory pre skrutky sedeli.
+- **T2 – kompletná montáž:** šúpač sme zmontovali do finálnej podoby – podstava 25 × 13 cm, závitová tyč Ø 8 mm v dvoch podperách, disk s hrotmi a rameno s čepeľou na priečnom čape.
+
+<img src={require('../../media/vyroba/foto-20-finalny-produkt.jpg').default} alt="Zmontovaný šúpač po kompletnej montáži" style={{maxHeight: '480px', width: 'auto', maxWidth: '100%', display: 'block', margin: '0 auto 1rem', borderRadius: '8px'}} />

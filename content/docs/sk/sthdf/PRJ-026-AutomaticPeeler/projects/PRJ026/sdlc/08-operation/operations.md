@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-09 18:45"
+modified: "2026-12-14 11:10"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -137,22 +137,35 @@ PRJ026 / 08-operation / operations.md
 
 ## 📖 Návod na použitie
 
-1. Postav šúpač na rovnú a stabilnú podložku.
-2. Nasaď jablko na hroty hriadeľa.
-3. Prilož šúpacie rameno s čepeľou k jablku.
-4. Otáčaj kľukou, kým čepeľ neprejde celý povrch jablka.
-5. Odkloň rameno a zlož ošúpané jablko.
+1. Postav šúpač na rovnú a stabilnú podložku (podstava má 25 × 13 cm).
+2. Nasaď jablko na hroty disku na hriadeli.
+3. Sklop rameno s čepeľou k jablku.
+4. Otáčaj kľukou za kolíkovú rúčku, kým čepeľ neprejde celý povrch jablka.
+5. Odklop rameno a zlož ošúpané jablko.
+
+<video controls muted playsInline preload="metadata" style={{maxWidth: '420px', width: '100%', display: 'block', margin: '0 auto'}} poster={require('../../media/vyroba/video-08-otacanie-klukou-poster.jpg').default}>
+  <source src={require('../../media/vyroba/video-08-otacanie-klukou.mp4').default} type="video/mp4" />
+</video>
+
+*Video: otáčanie kľukou a detail ramena s čepeľou pri disku s hrotmi.*
+
+<div style={{display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '1rem', margin: '1rem 0 1.5rem'}}>
+  <figure style={{margin: 0}}>
+    <img src={require('../../media/vyroba/foto-23-produkt-kluka.jpg').default} alt="Detail kľuky na konci závitovej tyče" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Kľuka na konci závitovej tyče.</em></figcaption>
+  </figure>
+  <figure style={{margin: 0}}>
+    <img src={require('../../media/vyroba/foto-24-produkt-rameno-s-cepelou.jpg').default} alt="Rameno s čepeľou a disk s hrotmi" loading="lazy" style={{width: '100%', aspectRatio: '3 / 4', objectFit: 'contain', background: 'var(--ifm-color-emphasis-100)', borderRadius: '6px'}} />
+    <figcaption><em>Rameno s čepeľou a disk s hrotmi.</em></figcaption>
+  </figure>
+</div>
 
 ## 🧼 Čistenie a údržba
 
 - Po použití opláchni diely, ktoré prišli do kontaktu s ovocím, a utri ich dosucha.
-- Pravidelne kontroluj ostrosť čepele a dotiahnutie skrutkových spojov.
+- Pravidelne kontroluj ostrosť čepele, dotiahnutie skrutiek a matíc na závitovej tyči.
 
 ## ⚠️ Bezpečnosť
 
 - Čepeľ je ostrá – pri čistení a manipulácii s ramenom drž ruky mimo ostria.
 - Pri šúpaní drž kľuku, nie jablko.
-
-:::info Doplniť
-Uprav kroky podľa hotového výrobku: ako sa rameno odkláňa, čo sa dá rozobrať pri čistení, či diely znesú umývačku riadu a ako sa mení čepeľ.
-:::

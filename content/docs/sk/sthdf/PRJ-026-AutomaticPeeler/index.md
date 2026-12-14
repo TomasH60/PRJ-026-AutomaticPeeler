@@ -72,7 +72,7 @@ locale: "sk"
 created: "2026-10-06 15:23"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-09 17:30"
+modified: "2026-12-14 09:30"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -150,7 +150,7 @@ V tomto variante je rameno uložené medzi dvoma stojkami na priečnom čape. Ze
 
 ## 📌 Stav projektu
 
-Diely šúpača sú vyrobené z hliníka a skúšobne zložené (9. 12. 2026). Teraz dokončujeme montáž a pripravujeme skúšky šúpania.
+Šúpač je vyrobený z hliníka a zmontovaný (podstava 25 × 13 cm, hriadeľ Ø 8 mm).
 
 - 🛠️ [PRJ026 — projekt v štruktúre triedneho dashboardu (prezentácia + SDLC)](./projects/PRJ026/index.md)
 - 🎬 [Prezentácia projektu (slides)](./projects/PRJ026/presentation/slides.md)

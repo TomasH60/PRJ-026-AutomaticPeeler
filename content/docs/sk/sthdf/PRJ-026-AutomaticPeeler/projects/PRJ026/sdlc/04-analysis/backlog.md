@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-09 18:45"
+modified: "2026-12-14 09:30"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -140,10 +140,10 @@ PRJ026 / 04-analysis / backlog.md
 | ID | Požiadavka | Priorita | Plánované overenie | Stav |
 |---|---|---|---|---|
 | R1 | Šúpač opakovane ošúpe ovocie a zeleninu | vysoká | Skúšky na vopred dohodnutých vzorkách | ⬜ neoverené |
-| R2 | Mechanizmus funguje podľa návrhu | vysoká | Skúšobná montáž a chod mechanizmu | 🟡 diely zapadajú, montáž prebieha |
+| R2 | Mechanizmus funguje podľa návrhu | vysoká | Skúšobná montáž a chod mechanizmu | 🟡 zostava zmontovaná |
 | R3 | Pohodlné ručné ovládanie | stredná | Praktická skúška a spätná väzba používateľa | ⬜ neoverené |
-| R4 | Kompaktné rozmery | stredná | Zmeranie zostavy a porovnanie s limitom | ⬜ limit treba dohodnúť |
-| R5 | Kvalitné spracovanie, prevažne hliník | stredná | Kontrola povrchu a zostavenia dielov | 🟡 diely vyrobené |
+| R4 | Kompaktné rozmery | stredná | Zmeranie zostavy a porovnanie s limitom | 🟡 podstava 25 × 13 cm |
+| R5 | Kvalitné spracovanie, prevažne hliník | stredná | Kontrola povrchu a zostavenia dielov | ✅ hliníková konštrukcia zmontovaná |
 | R6 | Jednoduché čistenie | nízka | Skúška čistenia po použití | ⬜ neoverené |
 | R7 | Bezpečná manipulácia s čepeľou, materiály vhodné na potraviny | vysoká | Kontrola návrhu a materiálov | ⬜ neoverené |
 
@@ -159,13 +159,9 @@ Konkrétne limity a kritériá prijatia dohodneme pred príslušnými skúškami
 | CNC frézovanie hliníkových dielov | ST057 | ✅ hotové (9. 12. 2026) |
 | Obrobenie hrany a zalisovanie čapu | ST057 | ✅ hotové (9. 12. 2026) |
 | Skúšobné zloženie dielov | ST056, ST057 | ✅ hotové (9. 12. 2026) |
-| Výber variantu ramena | ST056 | ⬜ doplniť |
-| Obstaranie čepele a spojovacích prvkov | ST057 | ⬜ doplniť |
-| Kompletná montáž | ST057 | 🟡 prebieha |
+| Výber variantu ramena | ST056 | ✅ hotové – rameno na priečnom čape |
+| Obstaranie čepele a spojovacích prvkov | ST057 | ✅ hotové |
+| Kompletná montáž | ST057 | ✅ hotové |
 | Skúšky šúpania, pevnosti a ovládania | ST056, ST057 | ⬜ čaká |
 | Úpravy podľa výsledkov skúšok | ST056, ST057 | ⬜ čaká |
 | Dokumentácia a prezentácia | ST056, ST057 | 🟡 prebieha |
-
-:::info Doplniť
-Aktualizuj stav úloh a dopíš tie, ktoré pribudnú počas montáže a testovania.
-:::

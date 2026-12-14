@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-09 18:45"
+modified: "2026-12-14 11:10"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -139,12 +139,13 @@ PRJ026 / 03-solution-architecture / design.md
 
 | Komponent | Funkcia | Materiál / výroba |
 |---|---|---|
-| Základná doska | Nesie celú zostavu | Hliník, CNC frézovanie |
+| Základná doska | Nesie celú zostavu | Hliník, 25 × 13 cm, CNC frézovanie |
 | Dve podpery | Vedú hriadeľ nad základňou | Hliník, CNC frézovanie |
-| Hriadeľ s hrotmi | Drží a otáča jablko | doplniť |
-| Kľuka | Ručný pohon hriadeľa | doplniť |
-| Šúpacie rameno s čepeľou | Prikladá čepeľ k jablku | Rameno z hliníka, nakupovaná čepeľ |
-| Uchytenie ramena | Umožňuje ramenu sledovať obrys jablka | podľa zvoleného variantu |
+| Hriadeľ | Nesie držiak ovocia a prenáša otáčanie z kľuky | Závitová tyč Ø 8 mm, uchytená maticami v podperách |
+| Držiak ovocia | Hroty, na ktoré sa nasadí jablko | Hliníkový disk so zalisovanými hrotmi |
+| Kľuka | Ručný pohon hriadeľa | Hliníková páka s kolíkovou rúčkou, pripevnená maticou na konci závitovej tyče |
+| Šúpacie rameno s čepeľou | Prikladá čepeľ k jablku | Hliníkové rameno, priskrutkovaná čepeľ |
+| Uchytenie ramena | Umožňuje ramenu sklopiť sa k jablku a sledovať jeho obrys | Priečny čap pri základnej doske |
 
 Väzby medzi komponentmi sú zakreslené v súbore `sdlc/02-top-level-architecture/diagram.drawio` (otvoríš ho v aplikácii draw.io alebo na app.diagrams.net).
 
@@ -155,6 +156,8 @@ Väzby medzi komponentmi sú zakreslené v súbore `sdlc/02-top-level-architectu
 | ![CAD zostava s ramenom otočným okolo zvislého čapu a pružinou](../../media/cad/rameno-pruzina.png) | ![CAD zostava so šikmým ramenom medzi dvoma stojkami](../../media/cad/rameno-cap.png) |
 | Rameno sa otáča okolo zvislého čapu. Pružina medzi ramenom a základňou pritláča čepeľ k jablku, aby pri otáčaní sledovala jeho obrys. | Rameno je uložené medzi dvoma stojkami na priečnom čape. Zelené zvýraznenie ukazuje polohu čepele voči hrotom držiaka ovocia. |
 
-:::info Doplniť
-Ktorý variant ste vybrali a prečo (funkcia, vyrobiteľnosť, rozmery, bezpečnosť).
-:::
+## ✅ Zvolený variant
+
+Na výrobu sme zvolili **rameno na priečnom čape**. Rameno sa sklápa okolo čapu pri základnej doske a čepeľ je priskrutkovaná na jeho hornom konci.
+
+<img src={require('../../media/vyroba/foto-21-produkt-strana-cepele.jpg').default} alt="Hotový šúpač s ramenom na priečnom čape" style={{maxHeight: '480px', width: 'auto', maxWidth: '100%', display: 'block', margin: '0 auto 1rem', borderRadius: '8px'}} />

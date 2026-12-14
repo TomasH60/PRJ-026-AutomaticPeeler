@@ -72,7 +72,7 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-09 18:45"
+modified: "2026-12-14 11:10"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -137,7 +137,7 @@ fm_reserved2: ""
 [🏠 Domov](../../index.md) · [⬅️ Nahor](../)
 # PRJ026 — AutomaticPeeler
 
-<img src={require('./media/vyroba/foto-19-skusobne-zlozenie.jpg').default} alt="AutomaticPeeler – skúšobne zložené hliníkové diely šúpača" style={{maxHeight: '420px', width: 'auto', maxWidth: '100%', display: 'block', margin: '0 auto 1rem', borderRadius: '8px'}} />
+<img src={require('./media/vyroba/foto-22-produkt-celkovy-pohlad.jpg').default} alt="AutomaticPeeler – hotový šúpač" style={{maxHeight: '420px', width: 'auto', maxWidth: '100%', display: 'block', margin: '0 auto 1rem', borderRadius: '8px'}} />
 
 **AutomaticPeeler – ručný šúpač jabĺk**
 
@@ -145,7 +145,7 @@ fm_reserved2: ""
 
 Kompaktný ručne ovládaný šúpač na ovocie a zeleninu s prevažne hliníkovou konštrukciou. Kľukou otáčame hriadeľ, na ktorého hroty sa nasadí jablko, a šúpacie rameno s čepeľou pri otáčaní sleduje jeho obrys. Diely vyrábame na CNC fréze.
 
-**Stav (9. 12. 2026):** diely sú vyrobené a skúšobne zložené, dokončujeme montáž a pripravujeme skúšky šúpania.
+**Stav:** šúpač je vyrobený a zmontovaný. Podstava má rozmery 25 × 13 cm, hriadeľ priemer 8 mm.
 
 - [Prezentácia / Slides](./presentation/slides.md)
 - [01 Business – zámer, zákazník, kritérium úspechu](./sdlc/01-business/notes.md)

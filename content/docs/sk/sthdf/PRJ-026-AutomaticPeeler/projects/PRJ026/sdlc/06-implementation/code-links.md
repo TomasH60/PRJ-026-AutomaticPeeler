@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-09-17 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-09 18:45"
+modified: "2026-12-14 09:30"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -139,13 +139,7 @@ PRJ026 / 06-implementation / code-links.md
 
 | Podklad | Odkaz |
 |---|---|
-| Repozitár projektu | doplniť |
-| CAD model (zostava a diely) | doplniť |
-| Výrobné podklady pre CNC (DXF / G-kód) | doplniť |
-
-:::info Doplniť
-Odkazy na repozitár, CAD súbory a výrobné podklady (napr. priečinok v repozitári alebo zdieľaný disk).
-:::
+| Repozitár projektu | [github.com/TomasH60/PRJ-026-AutomaticPeeler](https://github.com/TomasH60/PRJ-026-AutomaticPeeler) |
 
 ## 🏭 Výroba dielov – 9. 12. 2026 {#vyroba}
 
